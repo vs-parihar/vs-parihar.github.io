@@ -30,6 +30,14 @@
       "i": "app",
       "m": "emb",
       "s": 1
+    },
+    {
+      "n": "Mobile PDF Maker",
+      "u": "https://vs-parihar.github.io/Mobile-Pdf-Maker-/",
+      "d": "Create PDF directly from mobile Locally.",
+      "i": "app",
+      "m": "emb",
+      "s": 1
     }
   ],
   "so": [
